@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Food Notes: save dishes from Instagram and YouTube links</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1><span aria-hidden="true">🍜</span> Food Notes</h1>
+      <p class="tagline">Paste an Instagram or YouTube food link. We keep the place, the food and your notes. Then search what you want to eat, or pick a random meal.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel" aria-labelledby="add-title">
+      <h2 id="add-title">Add a link</h2>
+      <form id="link-form" class="row" novalidate>
+        <label class="sr-only" for="link-input">Instagram, YouTube or food link</label>
+        <input id="link-input" type="url" inputmode="url" placeholder="https://www.instagram.com/reel/... or https://youtu.be/..." autocomplete="off" spellcheck="false">
+        <button id="read-btn" type="submit" class="primary">Read link</button>
+      </form>
+      <p id="link-status" class="status" role="status" aria-live="polite"></p>
+      <div id="draft" hidden></div>
+    </section>
+
+    <section class="panel" aria-labelledby="library-title">
+      <div class="lib-head">
+        <h2 id="library-title">My food notes <span id="count" class="count"></span></h2>
+        <button id="random-btn" type="button" class="accent">🎲 Random meal</button>
+      </div>
+      <div id="random-box" class="random" hidden></div>
+      <label class="sr-only" for="search">Search your food notes</label>
+      <input id="search" type="search" placeholder="Search a dish, a place or a word from your notes…" autocomplete="off">
+      <div id="notes" class="notes"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">Notes are stored in this browser only.</div>
+  </footer>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

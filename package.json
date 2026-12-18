@@ -1,0 +1,13 @@
+{
+  "name": "food-notes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Save restaurants and dishes from Instagram and YouTube food links, search your cravings and pick a random meal.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
